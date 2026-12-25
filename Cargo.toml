@@ -1,0 +1,19 @@
+[package]
+name = "memfetch"
+version = "0.1.0"
+edition = "2021"
+description = "Мемный системный fetch в стиле neofetch/fastfetch"
+repository = "https://github.com/example/memfetch"
+license = "MIT"
+
+[[bin]]
+name = "memfetch"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+colored = "2.1"
+unicode-width = "0.1"
+
+[profile.release]
+opt-level = 3
